@@ -1,0 +1,126 @@
+/* Desktop-Only Styles */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f4;
+}
+
+header {
+    background-color: #333;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+header h1 {
+    font-size: 48px;
+    margin: 0;
+}
+
+nav ul {
+    list-style: none;
+    padding: 0;
+    background-color: #444;
+    text-align: center;
+    margin: 0;
+}
+
+nav ul li {
+    display: inline;
+    margin: 0 15px;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-size: 20px;
+    padding: 10px;
+    display: inline-block;
+}
+
+nav ul li a:hover {
+    background-color: #555;
+}
+
+main .container {
+    width: 1200px;
+    margin: 20px auto;
+    overflow: hidden; /* To contain floated columns */
+}
+
+.column {
+    float: left;
+    width: 33.33%;
+    padding: 10px;
+    box-sizing: border-box;
+}
+
+.column img {
+    width: 800px;
+    height: 400px;
+    display: block;
+    margin: 0 auto 10px;
+}
+
+.column p {
+    font-size: 24px;
+    line-height: 1.4;
+    text-align: center;
+}
+
+footer {
+    background-color: #333;
+    color: white;
+    text-align: center;
+    padding: 10px;
+    position: relative;
+    clear: both; /* Clear floats */
+}
+
+/* Mobile-Responsive Media Queries */
+@media screen and (max-width: 768px) {
+    header h1 {
+        font-size: 24px; /* Reduced from 48px */
+    }
+
+    nav ul li {
+        display: block; /* Stack nav items vertically */
+        margin: 5px 0;
+    }
+
+    nav ul li a {
+        font-size: 18px; /* Slightly reduced */
+        padding: 8px;
+    }
+
+    main .container {
+        width: 100%;
+        margin: 10px auto;
+        display: flex;
+        flex-direction: column; /* Stack columns vertically */
+        align-items: center;
+    }
+
+    .column {
+        float: none; /* Remove floats for mobile */
+        width: 100%;
+        max-width: 600px; /* Limit width on larger mobiles */
+        padding: 10px;
+    }
+
+    .column img {
+        width: 100%;
+        max-width: 100%; /* Scale images to fit container */
+        height: auto;
+    }
+
+    .column p {
+        font-size: 16px; /* Reduced from 24px */
+        line-height: 1.5;
+    }
+
+    body {
+        padding: 0 10px; /* Add small side padding for mobile */
+    }
+}
